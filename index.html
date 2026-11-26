@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MindMap | Mapas mentais</title>
+  <meta name="description" content="Crie mapas mentais com tópicos conectados: adicione, edite, colora e reorganize arrastando.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="barra">
+    <h1 class="marca">Mind<b>Map</b></h1>
+    <div class="ferramentas" role="toolbar" aria-label="Ferramentas">
+      <button class="ft" id="add-filho" title="Novo tópico filho (Tab)">＋ Filho</button>
+      <button class="ft" id="add-irmao" title="Novo tópico irmão (Enter)">＋ Irmão</button>
+      <span class="sep"></span>
+      <div class="cores" id="cores" aria-label="Cor do tópico"></div>
+      <span class="sep"></span>
+      <button class="ft" id="apagar" title="Apagar tópico (Delete)">🗑</button>
+      <button class="ft" id="organizar" title="Organizar automaticamente">✨ Organizar</button>
+      <span class="sep"></span>
+      <button class="ft" id="exportar" title="Baixar imagem PNG">⬇ PNG</button>
+      <button class="ft" id="novo" title="Começar um mapa novo">Novo mapa</button>
+    </div>
+  </header>
+
+  <main class="area" id="area" tabindex="0" aria-label="Área do mapa mental. Arraste o fundo para mover, use a roda do mouse para zoom.">
+    <div class="mundo" id="mundo">
+      <svg class="ligacoes" id="ligacoes" aria-hidden="true"></svg>
+      <div id="nos"></div>
+    </div>
+  </main>
+
+  <div class="zoom" role="group" aria-label="Zoom">
+    <button id="zoom-menos" aria-label="Diminuir zoom">−</button>
+    <output id="zoom-val">100%</output>
+    <button id="zoom-mais" aria-label="Aumentar zoom">+</button>
+    <button id="centralizar" aria-label="Centralizar" title="Centralizar">⌖</button>
+  </div>
+  <p class="ajuda" id="ajuda"><b>Dicas:</b> clique duas vezes para editar · Tab cria filho · Enter cria irmão · arraste os tópicos · arraste o fundo para mover a tela</p>
+  <div class="toast" id="toast" role="status" hidden></div>
+  <script src="js/script.js"></script>
+</body>
+</html>
